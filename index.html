@@ -93,11 +93,42 @@
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav>
-  <a class="brand" href="#">MOBILE <span>CAFE.</span></a>
-  <div class="navlinks"><a href="#services">Services</a><a href="#products">Accessories</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
-  <a class="btn" href="https://wa.me/919313157334?text=Hi%20Mobile%20Cafe%2C%20I%20want%20to%20know%20more." target="_blank" rel="noopener">WhatsApp Us ↗</a>
-</nav></div></header>
+
+<header>
+  <div class="wrap">
+    <nav class="main-nav">
+
+      <a class="brand" href="#">MOBILE <span>CAFE.</span></a>
+
+      <button class="menu-dots" onclick="toggleMenu()">
+        ⋮
+      </button>
+
+      <div class="dropdown-menu" id="dropdownMenu">
+        <a href="#">Home</a>
+        <a href="#skins">Skins</a>
+
+        <div class="menu-group">
+          <a href="#products">Accessories ▾</a>
+          <div class="submenu">
+            <a href="#cases">Cases</a>
+            <a href="#glasses">Glasses</a>
+            <a href="#camera-rings">Camera Rings</a>
+          </div>
+        </div>
+
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <a class="btn" href="https://wa.me/919313157334">
+        WhatsApp Us ↗
+      </a>
+
+    </nav>
+  </div>
+</header>
+
 <main>
   <section class="hero"><div class="wrap hero-grid">
     <div><div class="eyebrow">Trendy. Tough. Trustworthy.</div>
